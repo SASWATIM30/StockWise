@@ -112,3 +112,7 @@ Application screenshots are available in the "screenshots/" directory.
 14. Author
 Developed as a MERN Stack Full-Stack Development technical assignment.
 GitHub Repository:
+=======
+# StockWise
+A MERN-based smart inventory management system for small retail businesses.
+>>>>>>> 9a6755dc8cd952925d12c4e1c952725b9e6e4194
